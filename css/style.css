@@ -281,4 +281,108 @@ text-align: center;
     color: #101010;
     margin-top: 30px;
 }
+.computer_wrapper{
+    display: flex;
+    gap: 22px;
+}
+
+.computer_one{
+    width: 424px;
+    height: 189px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 6px;
+}
+
+.computer_one h4{
+    color: #000000;
+    font-size: 21px;
+    font-weight: 500;
+    font-family: "Jost", sans-serif;
+    padding-bottom: 20px;
+}
+.computer_one h5{
+    color: #606060;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Jost", sans-serif;
+    padding-bottom: 16px;
+}
+.computer_one p{
+    color: #606060;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Jost", sans-serif;
+    padding-bottom: 16px;
+    line-height: 27px;
+    width: 353px;
+}
+
+.Software_Skills{
+    margin-top: 24px
+}
+
+.Software_Skills h4{
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Jost", sans-serif;
+    color: #101010;
+    padding-bottom: 24px;
+}
+
+.Experience{
+    margin-top: 24px
+}
+
+.Experience h4{
+     font-size: 24px;
+    font-weight: 500;
+    font-family: "Jost", sans-serif;
+    color: #101010;
+    padding-bottom: 24px;
+}
 /* css experience_part end here */
+
+
+/* css portfolio section start here */
+#Portfolio_section{
+    padding: 130px 0;
+}
+
+.portfolio_content img{
+    padding-bottom: 10px;
+}
+.portfolio_content{
+    text-align: center;
+    padding-bottom: 50px;
+}
+.portfolio_content h2{
+     font-size: 44px;
+    font-weight: 700;
+    font-family: "Jost", sans-serif;
+    color: #101010;
+}
+
+
+.portfolio_wrapper_img{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+/* css portfolio section end here */
+
+/* css Feedback_section start here */
+#Feedback_section{
+    padding: 130px;
+}
+.Feedback_content{
+    text-align: center;
+    padding-bottom: 42px;
+}
+.Feedback_content h2{
+      font-size: 44px;
+    font-weight: 700;
+    font-family: "Jost", sans-serif;
+    color: #101010;
+}
+/* css Feedback_section end here */
