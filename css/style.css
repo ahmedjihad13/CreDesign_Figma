@@ -385,4 +385,148 @@ text-align: center;
     font-family: "Jost", sans-serif;
     color: #101010;
 }
+
+.Feedback_card{
+    width: 424px;
+    height: 279px;
+    background-color: #f5efef;
+    padding: 40px 30px 60px;
+    border-radius: 8px;
+}
+
+.Feedback_card:hover{
+background-color: #FFE2D1;
+transition: 0.3s;
+}
+
+.feedback{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.Feedback_two h3{
+    font-size: 24px;
+    font-weight: 500;
+    color: #101010;
+     font-family: "Jost", sans-serif;
+}
+.Feedback_two h5{
+    font-size: 16px;
+    font-weight: 400;
+    color: #606060;
+     font-family: "Jost", sans-serif;
+}
+
+
+.Feedback_card p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #606060;
+    width: 364px;
+    padding-top: 20px;
+}
+
+.Feedback_card_Wrapper{
+    display: flex;
+    gap: 12px;
+}
 /* css Feedback_section end here */
+
+/* css repured_section start here */
+#reputed_section{
+    padding: 130px 0;
+}
+
+.reputed_content h2{
+    font-size: 44px;
+    font-weight: 700;
+     font-family: "Jost", sans-serif;
+}
+
+.reputed_content{
+    text-align: center;
+}
+
+.logo_reputed{
+    padding: 30px 65px;
+ border: 1px solid #FFE2D1;
+border-radius: 8px;
+}
+.logo_reputed:hover{
+background-color: #FFE2D1;
+transition: 0.3s;
+}
+.reputed_wrappe{
+    margin-top: 50px;
+    display: flex;
+    gap: 24px;
+}
+/* css repured_section end here */
+
+/* css letest section start here */
+#letest_section{
+    padding: 130px 0;
+}
+
+.letest_content{
+    text-align: center;
+}
+.letest_content h2{
+        font-size: 44px;
+    font-weight: 700;
+     font-family: "Jost", sans-serif;
+}
+.img_content{
+    padding: 30px;
+}
+.img_content h4{
+    font-size: 16px;
+    font-weight: 400;
+     font-family: "Jost", sans-serif;
+     color: #6F6B80;
+     
+}
+.img_content h2{
+    font-size: 24px;
+    font-weight: 500;
+     font-family: "Jost", sans-serif;
+     color: #101010;
+     width: 354px;
+     padding-top: 20px;
+     
+}
+
+.img_content a{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Jost", sans-serif;
+    color: #FF6B00;
+    padding-top: 26px;
+}
+
+.letest_box{
+    border: 1px solid #FFE2D1;
+}
+
+.letest_box_wrapper{
+    display: flex;
+    gap: 24px;
+    margin-top: 40px;
+}
+/* css letest section end here */
+
+/* css input section start here */
+#input_section{
+    padding: 130px 0;
+}
+.input_content{
+    text-align: center;
+    color: #101010;
+    font-size: 44px;
+    font-weight: 700;
+    font-family: "Jost", sans-serif;
+}
+
+/* css input section end here */
