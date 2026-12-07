@@ -529,4 +529,105 @@ transition: 0.3s;
     font-family: "Jost", sans-serif;
 }
 
+.input_left{
+    display: flex;
+  gap: 24px;
+  margin-top: 50px;
+   
+}
+
+.input_left{
+    display: flex;
+    flex-wrap: wrap;
+    width: 1000px;
+}
+.input_left input{
+    padding: 20px 270px 20px 20px;
+    border: 1px solid #FFE2D1;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #606060;
+    font-family: "Jost", sans-serif;
+    outline: none;
+}
+
+.input_left textarea{
+    border: 1px solid #FFE2D1;
+    padding: 20px 750px 152px 20px;
+     border-radius: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #606060;
+    font-family: "Jost", sans-serif;
+    outline: none;
+}
+
+.input_part{
+    display: flex;
+}
+.input_left a{
+    font-size: 21px;
+    font-family: "Jost", sans-serif;
+    padding: 15px 32px;
+    background-color: transparent;
+    border: 1px solid #FF6B00;
+    color: #FF6B00;
+    border-radius: 6px;
+}
+
+.input_left a:hover{
+    background-color: #FF6B00;
+    color: #f5efef;
+    transition: 0.3s;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.input_right{
+    margin-top: 50px;
+}
+.contact_logo i{
+
+    color: #FF6B00;
+    background-color: #FFE2D1;
+    padding: 12px 28px;
+    border-radius: 9px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact_content h4{
+    font-size: 24px;
+    font-weight: 500;
+      font-family: "Jost", sans-serif;
+       color: #101010;
+       padding-bottom: 5px;
+}
+.contact_content p{
+    font-size: 16px;
+    font-weight: 400;
+      font-family: "Jost", sans-serif;
+    color: #606060;
+      
+}
+
+.contact_wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
 /* css input section end here */
+
+/* css footer section start here */
+#footer_section{
+    background-color: #000000;
+    padding: 130px 115px;
+}
+
+/* css footer section end here */
